@@ -2,9 +2,12 @@
 
 # dependencies
 /node_modules
-/.pnp
-.pnp.*
-.yarn/*
+/admin-panel/node_modules
+/admin-panel/.pnp
+/admin-panel/.pnp.*
+/admin-panel/.yarn/*
+/admin-panel/dist
+!.admin-panel/public
 !.yarn/patches
 !.yarn/plugins
 !.yarn/releases
@@ -39,3 +42,5 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+.vscode/*
