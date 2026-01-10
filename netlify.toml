@@ -2,6 +2,16 @@
   command = "npm run build"
   publish = "dist"
 
+[build.environment]
+  NODE_VERSION = "18"
+
+# Disable Next.js plugin (this is a Vite React app)
+[[plugins]]
+package = "@netlify/plugin-nextjs"
+
+  [plugins.inputs]
+  disabled = true
+
 [[redirects]]
   from = "/*"
   to = "/index.html"
